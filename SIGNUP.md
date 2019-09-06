@@ -16,17 +16,14 @@ Authorization : <token>
 ```json
 {
 	"user" :{
-		"password" : "unifarmpassword",
-    	        "email" : "ywooo21@gmail.com",
-    	        "name" : "박영우",
-    	        "entranceYear" : "15",
-    	        "major" : "아트앤테크놀로지",
+		"password" : "1234abcd",
+    	        "email" : "ywo21@gmail.com",
+    	        "name" : "이영우",
+    	        "entranceYear" : "14",
+    	        "major" : "전자공학과",
 		"gender" : "M"
 	},
-	"keywords":[
-			{"info" : "공대"}, 
-			{"info" : "코딩"}
-		]
+	"keywords" : ["어촌", "일손", "마을공동체"]
 }
 ```
 ### 응답 바디
