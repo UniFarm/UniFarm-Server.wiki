@@ -3,4 +3,4 @@
 #### [사용자 전공 기준 프로그램 조회](https://github.com/UniFarm/UniFarm-Server/wiki/%EC%A0%84%EA%B3%B5-%EA%B8%B0%EC%A4%80-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%A1%B0%ED%9A%8C)
 #### [사용자 관심 키워드 기준 프로그램 조회]()
 #### [프로그램 신청](https://github.com/UniFarm/UniFarm-Server/wiki/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%8B%A0%EC%B2%AD)
-#### [실시간 인기 프로그램 조회]()
+#### [실시간 인기 프로그램 조회](https://github.com/UniFarm/UniFarm-Server/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9D%B8%EA%B8%B0-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%A1%B0%ED%9A%8C)
