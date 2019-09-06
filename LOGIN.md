@@ -16,7 +16,7 @@ Authorization : <token>
 ```json
 {
 	"email" : "ywooo21@gmail.com",
-	"password" : "unifarmpasswordEFE"
+	"password" : "unifarmpassword"
 }
 ```
 ### 응답 바디
