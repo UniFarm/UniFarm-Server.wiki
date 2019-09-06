@@ -20,7 +20,7 @@ Authorization : <token>
     "name" : "박영우",
     "entranceYear" : "15",
     "major" : "아트앤테크놀로지",
-	"gender" : "M"
+    "gender" : "M"
 }
 ```
 ### 응답 바디
