@@ -27,7 +27,7 @@ Authorization : <token>
 {
     "status": 201,
     "message": "로그인 성공",
-    "data": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1bmlmYXJtIiwidXNlcl9JZHgiOjJ9.mfi0q_UjJS749Jc4FhJV3CT689GiTh9hp6_s-E5qd7I"
+    "data": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1bmlmYXJtIiwidXNlcl9JZHgiOjl9.2FguegbBxWfn_MvGHkdQzpssoBXh-GWvQQInVZBuZgE"
 }
 ```
 
